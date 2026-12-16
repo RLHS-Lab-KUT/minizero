@@ -1,0 +1,43 @@
+ファイル xrl_viz/data/az_corpus15/free_n128.json  ply 41  実際の着手 B8
+sha256 4e4ee515f74f86b6eb1c989e6b73eda9df038e5cbb9e14bbb71360a6c36e1107
+  config nn_file_name = othello_8x8_az_n128/model/weight_iter_150000.pt
+  config nn_type_name = alphazero
+  config nn_num_blocks = 1
+  config nn_num_hidden_channels = 256
+  config nn_use_corner_aux_head = false
+  config env_othello_use_corner_feature = false
+  config actor_num_simulation = 128
+  config actor_mcts_puct_init = 1.25
+  config actor_mcts_puct_base = 19652
+  config actor_mcts_value_rescale = false
+  config actor_use_gumbel = false
+  config actor_use_dirichlet_noise = false
+  config actor_use_random_rotation_features = false
+  config program_seed = 0
+
+手番 W  空き 19  （X = 黒，O = 白，1 段目が上）
+  A B C D E F G H
+1 - - O - - O - -
+2 - - O O O O - -
+3 X X X X X X X X
+4 - X X O O O X -
+5 O X O X O O X O
+6 O O X X O O O O
+7 O - X X O O - O
+8 - - - X O X - -
+合法手 10: A2 B2 G2 H2 A4 H4 B7 B8 C8 G8
+合法手と根の子が同じ: True
+
+根 N=129  Q 生 +0.528892  Q 白から -0.528892
+手   N    P         Q 生        Q 白から    表と一致
+B8   81  0.251656  +0.425128  -0.425128  True
+G8    4  0.058668  +0.697595  -0.697595  True
+B7   23  0.396773  +0.738277  -0.738277  True
+A2    4  0.047320  +0.677688  -0.677688  True
+C8   11  0.140076  +0.662953  -0.662953  True
+H4    0  0.014509  +0.000000          —  True
+H2    2  0.038294  +0.684180  -0.684180  True
+A4    2  0.018273  +0.593382  -0.593382  True
+G2    0  0.008708  +0.000000          —  True
+B2    1  0.019880  +0.830672  -0.830672  True
+全部一致（根の子が 10 手だけであることを含む）: True
